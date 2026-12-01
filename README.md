@@ -28,6 +28,11 @@
   </tr>
 </table>
 
+### Documentos de la receta
+
+- [Receta completa](receta.md): ingredientes, tiempos y preparación paso a paso.
+- [Historia de la receta](historia.md): origen, evolución y aprendizajes.
+
 ---
 
 ### ⏱️ Información de la Receta
